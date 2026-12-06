@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T15:13:29.789560+00:00",
+  "generated_at": "2026-12-06T15:15:54.619534+00:00",
   "owner": "akeshi02",
   "books": [
     {
@@ -9,7 +9,7 @@
       "language": "HTML",
       "topics": [],
       "stars": 0,
-      "updated_at": "2026-12-04T14:20:58Z"
+      "updated_at": "2026-12-05T15:13:30Z"
     },
     {
       "repo": "comic-reader",
