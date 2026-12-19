@@ -1,7 +1,16 @@
 {
-  "generated_at": "2026-12-18T11:59:30.270293+00:00",
+  "generated_at": "2026-12-19T11:29:57.300707+00:00",
   "owner": "akeshi02",
   "books": [
+    {
+      "repo": "site-library",
+      "description": "",
+      "url": "https://akeshi02.github.io/site-library/",
+      "language": "HTML",
+      "topics": [],
+      "stars": 0,
+      "updated_at": "2026-12-18T11:59:31Z"
+    },
     {
       "repo": "kens-robolabs",
       "description": "Browser robot-arm kinematics studio with an in-browser ROS 2 lab",
@@ -19,15 +28,6 @@
       "topics": [],
       "stars": 0,
       "updated_at": "2026-12-18T06:42:22Z"
-    },
-    {
-      "repo": "site-library",
-      "description": "",
-      "url": "https://akeshi02.github.io/site-library/",
-      "language": "HTML",
-      "topics": [],
-      "stars": 0,
-      "updated_at": "2026-12-17T12:24:03Z"
     },
     {
       "repo": "comic-reader",
