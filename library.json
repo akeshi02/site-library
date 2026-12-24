@@ -1,7 +1,16 @@
 {
-  "generated_at": "2026-12-23T13:07:37.575326+00:00",
+  "generated_at": "2026-12-24T13:15:49.997639+00:00",
   "owner": "akeshi02",
   "books": [
+    {
+      "repo": "site-library",
+      "description": "",
+      "url": "https://akeshi02.github.io/site-library/",
+      "language": "HTML",
+      "topics": [],
+      "stars": 0,
+      "updated_at": "2026-12-23T13:07:38Z"
+    },
     {
       "repo": "homework-handwriter",
       "description": "Turns your own Word or PDF answers into pages in your own handwriting. Offline, for Windows.",
@@ -10,15 +19,6 @@
       "topics": [],
       "stars": 2,
       "updated_at": "2026-12-22T14:21:59Z"
-    },
-    {
-      "repo": "site-library",
-      "description": "",
-      "url": "https://akeshi02.github.io/site-library/",
-      "language": "HTML",
-      "topics": [],
-      "stars": 0,
-      "updated_at": "2026-12-22T13:30:11Z"
     },
     {
       "repo": "kens-robolabs",
