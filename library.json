@@ -1,7 +1,16 @@
 {
-  "generated_at": "2026-12-24T13:15:49.997639+00:00",
+  "generated_at": "2026-12-25T13:04:23.445452+00:00",
   "owner": "akeshi02",
   "books": [
+    {
+      "repo": "glitch-and-guide",
+      "description": "Website for the Glitch & Guide YouTube channel",
+      "url": "https://akeshi02.github.io/glitch-and-guide/",
+      "language": "HTML",
+      "topics": [],
+      "stars": 0,
+      "updated_at": "2026-12-25T11:24:11Z"
+    },
     {
       "repo": "site-library",
       "description": "",
@@ -9,7 +18,7 @@
       "language": "HTML",
       "topics": [],
       "stars": 0,
-      "updated_at": "2026-12-23T13:07:38Z"
+      "updated_at": "2026-12-24T13:15:51Z"
     },
     {
       "repo": "homework-handwriter",
@@ -28,15 +37,6 @@
       "topics": [],
       "stars": 0,
       "updated_at": "2026-12-18T08:14:06Z"
-    },
-    {
-      "repo": "glitch-and-guide",
-      "description": "Website for the Glitch & Guide YouTube channel",
-      "url": "https://akeshi02.github.io/glitch-and-guide/",
-      "language": "HTML",
-      "topics": [],
-      "stars": 0,
-      "updated_at": "2026-12-18T06:42:22Z"
     },
     {
       "repo": "comic-reader",
