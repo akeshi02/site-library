@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-28T15:37:18.589447+00:00",
+  "generated_at": "2026-12-29T14:34:26.664942+00:00",
   "owner": "akeshi02",
   "books": [
+    {
+      "repo": "kens-robolabs",
+      "description": "Browser robot-arm kinematics studio with an in-browser ROS 2 lab",
+      "url": "https://akeshi02.github.io/kens-robolabs/",
+      "language": "JavaScript",
+      "topics": [],
+      "stars": 0,
+      "updated_at": "2026-12-29T14:29:56Z"
+    },
+    {
+      "repo": "glitch-and-guide",
+      "description": "Website for the Glitch & Guide YouTube channel",
+      "url": "https://akeshi02.github.io/glitch-and-guide/",
+      "language": "HTML",
+      "topics": [],
+      "stars": 0,
+      "updated_at": "2026-12-29T13:40:01Z"
+    },
     {
       "repo": "site-library",
       "description": "",
@@ -9,7 +27,7 @@
       "language": "HTML",
       "topics": [],
       "stars": 0,
-      "updated_at": "2026-12-27T12:41:12Z"
+      "updated_at": "2026-12-28T15:37:20Z"
     },
     {
       "repo": "homework-handwriter",
@@ -19,24 +37,6 @@
       "topics": [],
       "stars": 2,
       "updated_at": "2026-12-27T12:28:08Z"
-    },
-    {
-      "repo": "glitch-and-guide",
-      "description": "Website for the Glitch & Guide YouTube channel",
-      "url": "https://akeshi02.github.io/glitch-and-guide/",
-      "language": "HTML",
-      "topics": [],
-      "stars": 0,
-      "updated_at": "2026-12-25T11:24:11Z"
-    },
-    {
-      "repo": "kens-robolabs",
-      "description": "Browser robot-arm kinematics studio with an in-browser ROS 2 lab",
-      "url": "https://akeshi02.github.io/kens-robolabs/",
-      "language": "JavaScript",
-      "topics": [],
-      "stars": 0,
-      "updated_at": "2026-12-18T08:14:06Z"
     },
     {
       "repo": "comic-reader",
