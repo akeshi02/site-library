@@ -1,15 +1,24 @@
 {
-  "generated_at": "2026-12-29T14:34:26.664942+00:00",
+  "generated_at": "2026-12-30T13:41:24.069493+00:00",
   "owner": "akeshi02",
   "books": [
     {
       "repo": "kens-robolabs",
       "description": "Browser robot-arm kinematics studio with an in-browser ROS 2 lab",
       "url": "https://akeshi02.github.io/kens-robolabs/",
-      "language": "JavaScript",
+      "language": "HTML",
       "topics": [],
       "stars": 0,
-      "updated_at": "2026-12-29T14:29:56Z"
+      "updated_at": "2026-12-29T14:35:20Z"
+    },
+    {
+      "repo": "site-library",
+      "description": "",
+      "url": "https://akeshi02.github.io/site-library/",
+      "language": "HTML",
+      "topics": [],
+      "stars": 0,
+      "updated_at": "2026-12-29T14:34:27Z"
     },
     {
       "repo": "glitch-and-guide",
@@ -19,15 +28,6 @@
       "topics": [],
       "stars": 0,
       "updated_at": "2026-12-29T13:40:01Z"
-    },
-    {
-      "repo": "site-library",
-      "description": "",
-      "url": "https://akeshi02.github.io/site-library/",
-      "language": "HTML",
-      "topics": [],
-      "stars": 0,
-      "updated_at": "2026-12-28T15:37:20Z"
     },
     {
       "repo": "homework-handwriter",
