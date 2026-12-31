@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-30T13:41:24.069493+00:00",
+  "generated_at": "2026-12-31T13:55:10.072514+00:00",
   "owner": "akeshi02",
   "books": [
+    {
+      "repo": "homework-handwriter",
+      "description": "Turns your own Word or PDF answers into pages in your own handwriting. Offline, for Windows.",
+      "url": "https://akeshi02.github.io/homework-handwriter/",
+      "language": "Python",
+      "topics": [],
+      "stars": 2,
+      "updated_at": "2026-12-30T15:27:03Z"
+    },
+    {
+      "repo": "site-library",
+      "description": "",
+      "url": "https://akeshi02.github.io/site-library/",
+      "language": "HTML",
+      "topics": [],
+      "stars": 0,
+      "updated_at": "2026-12-30T13:41:25Z"
+    },
     {
       "repo": "kens-robolabs",
       "description": "Browser robot-arm kinematics studio with an in-browser ROS 2 lab",
@@ -12,15 +30,6 @@
       "updated_at": "2026-12-29T14:35:20Z"
     },
     {
-      "repo": "site-library",
-      "description": "",
-      "url": "https://akeshi02.github.io/site-library/",
-      "language": "HTML",
-      "topics": [],
-      "stars": 0,
-      "updated_at": "2026-12-29T14:34:27Z"
-    },
-    {
       "repo": "glitch-and-guide",
       "description": "Website for the Glitch & Guide YouTube channel",
       "url": "https://akeshi02.github.io/glitch-and-guide/",
@@ -28,15 +37,6 @@
       "topics": [],
       "stars": 0,
       "updated_at": "2026-12-29T13:40:01Z"
-    },
-    {
-      "repo": "homework-handwriter",
-      "description": "Turns your own Word or PDF answers into pages in your own handwriting. Offline, for Windows.",
-      "url": "https://akeshi02.github.io/homework-handwriter/",
-      "language": "Python",
-      "topics": [],
-      "stars": 2,
-      "updated_at": "2026-12-27T12:28:08Z"
     },
     {
       "repo": "comic-reader",
